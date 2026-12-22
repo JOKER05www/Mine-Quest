@@ -1,4 +1,4 @@
-# Mine Quest Professional（マインクエスト プロフェッショナル）v1.3.207
+# Mine Quest Professional（マインクエスト プロフェッショナル）v1.3.208
 
 ![Mine Quest Professional](files/professional/cover.jpg)
 
@@ -8,8 +8,8 @@
 
 | あなたの状況 | ダウンロード |
 |---|---|
-| **これから始める** | **[ワールド版をダウンロード（.mcworld・約50MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_3D_v1.3.207.mcworld)** |
-| **今のワールドを続ける** | **[アドオン版をダウンロード（.mcaddon・約50MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_3D_v1.3.207.mcaddon)** |
+| **これから始める** | **[ワールド版をダウンロード（.mcworld・約50MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.208.mcworld)** |
+| **今のワールドを続ける** | **[アドオン版をダウンロード（.mcaddon・約50MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.208.mcaddon)** |
 
 必要なのは、どちらか1つだけです。
 
