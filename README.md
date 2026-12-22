@@ -34,18 +34,18 @@
 | [マップの アップデートツール（PC）](https://github.com/JOKER05www/mine-quest/raw/main/files/MineQuest_update.zip) | 前の 版の 配布マップを 第128版に する（約26MB）（冒険の 続きは そのまま。町や 城の 並びは 前の まま） |
 
 
-## 新作「もう一つの世界」（第139版）
+## 新作「もう一つの世界」（第140版）
 
 大陸に 立つ ボス 70体と ラスボス、そして 裏ボスに いどむ、もう一つの マインクエスト。916体の 姿・技の 演出・カメラを すべて 作り直しました。
 
 | ファイル | 内容 |
 |---|---|
-| **[もう一つの世界](https://github.com/JOKER05www/mine-quest/raw/main/files/MineQuest_another_world.mcworld)** | 開くだけで 遊べる ワールド（約51MB）。本体の アドオンは いりません |
+| **[もう一つの世界](https://github.com/JOKER05www/mine-quest/raw/main/files/MineQuest_another_world.mcworld)** | 開くだけで 遊べる ワールド（約49MB）。本体の アドオンは いりません |
 | **[攻略ガイド](GUIDE_ANOTHER_WORLD.md)** | ボス 72体の 場所・Lv・仕掛け |
 
 ![大きさの くらべ](files/another/size.png)
 
-難易度は 簡易・標準・魔境から 選べます。第139版で 地形も 直しました。
+難易度は 簡易・標準・魔境から 選べます。地形も 直しました。
 
 ![地形の 前と あと](files/another/terrain.jpg)
 
