@@ -11,7 +11,7 @@
 | **これから始める** | **[ワールド版をダウンロード（.mcworld・約51MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.206.mcworld)** |
 | **今のワールドを続ける** | **[アドオン版をダウンロード（.mcaddon・約50MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.206.mcaddon)** |
 
-必要なのは、どちらか1つだけです。どちらにも、モンスターや武器を自分で作れる「創造の書」が入っています。
+必要なのは、どちらか1つだけです。
 
 - **ワールド版**は、必要な設定が済んだサバイバルのワールドです。取り込みが早く、開くだけで遊べます。地形は全員同じです。
 - **アドオン版**は、今遊んでいるワールドや、好きな地形で作った新しいワールドに入れて使います。
