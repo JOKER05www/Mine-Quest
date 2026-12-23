@@ -1,15 +1,15 @@
-# Mine Quest Professional（マインクエスト プロフェッショナル）v1.3.214
+# Mine Quest Professional（マインクエスト プロフェッショナル）v1.3.215
 
 ![Mine Quest Professional](files/professional/cover.jpg)
 
-いつものサバイバルで遊べる、アクションRPGのアドオンです（マインクラフト統合版）。800体以上のモンスターを仲間にして、自分がそのモンスターに切り替わって戦います。38体の大ボスと、32種類の地下迷宮が待っています。無料です。
+いつものサバイバルで遊べる、アクションRPGのアドオンです（マインクラフト統合版）。800体以上のモンスターを仲間にして、自分がそのモンスターに切り替わって戦います。50体の大ボスと、44種類の地下迷宮が待っています。無料です。
 
 ## どちらを使うか
 
 | あなたの状況 | ダウンロード |
 |---|---|
-| **これから始める** | **[ワールド版をダウンロード（.mcworld・約52MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.214.mcworld)** |
-| **今のワールドを続ける** | **[アドオン版をダウンロード（.mcaddon・約51MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.214.mcaddon)** |
+| **これから始める** | **[ワールド版をダウンロード（.mcworld・約52MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.215.mcworld)** |
+| **今のワールドを続ける** | **[アドオン版をダウンロード（.mcaddon・約52MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.215.mcaddon)** |
 
 必要なのは、どちらか1つだけです。
 
