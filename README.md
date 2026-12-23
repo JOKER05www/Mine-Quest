@@ -1,4 +1,4 @@
-# Mine Quest Professional（マインクエスト プロフェッショナル）v1.3.218
+# Mine Quest Professional（マインクエスト プロフェッショナル）v1.3.219
 
 ![Mine Quest Professional](files/professional/cover.jpg)
 
@@ -8,14 +8,14 @@
 
 | あなたの状況 | 通常版（PCなど） | 軽い版（スイッチ・スマホ向け） |
 |---|---|---|
-| **これから始める** | **[ワールド版（.mcworld・約52MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.218.mcworld)** | **[ワールド版・軽い版（.mcworld・約35MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.218_light.mcworld)** |
-| **今のワールドを続ける** | **[アドオン版（.mcaddon・約52MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.218.mcaddon)** | **[アドオン版・軽い版（.mcaddon・約35MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.218_light.mcaddon)** |
+| **これから始める** | **[ワールド版（.mcworld・約52MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.219.mcworld)** | **[ワールド版・軽い版（.mcworld・約33MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.219_light.mcworld)** |
+| **今のワールドを続ける** | **[アドオン版（.mcaddon・約52MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.219.mcaddon)** | **[アドオン版・軽い版（.mcaddon・約33MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.219_light.mcaddon)** |
 
 必要なのは、4つのうち1つだけです。
 
 **スイッチや、読み込み中に落ちる端末はこちら（軽い版）。先に通常版のパックを消してください。**
 
-- **軽い版**は、絵の細かさを縦横半分にして、読み込む量を減らしたものです。モンスターの形・動き・技は通常版と同じです。
+- **軽い版**は、読み込む量を減らしたものです。絵の細かさを下げ、同じ種類の技は同じ動きにまとめ、エフェクトの粒を少なめにしています。技の威力とモンスターの種類は通常版と同じです。
 - 通常版と軽い版は、同時に入れられません。入れかえるときは、マイクラの「設定」の「ストレージ」で、前に入れたMine Quest Professionalのパックを先に消します。遊んでいるワールドは消さないでください。
 - **ワールド版**は、必要な設定が済んだサバイバルのワールドです。取り込みが早く、開くだけで遊べます。地形は全員同じです。
 - **アドオン版**は、今遊んでいるワールドや、好きな地形で作った新しいワールドに入れて使います。
