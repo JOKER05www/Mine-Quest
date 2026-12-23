@@ -1,4 +1,4 @@
-# Mine Quest Professional（マインクエスト プロフェッショナル）v1.3.217
+# Mine Quest Professional（マインクエスト プロフェッショナル）v1.3.218
 
 ![Mine Quest Professional](files/professional/cover.jpg)
 
@@ -8,8 +8,8 @@
 
 | あなたの状況 | 通常版（PCなど） | 軽い版（スイッチ・スマホ向け） |
 |---|---|---|
-| **これから始める** | **[ワールド版（.mcworld・約52MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.217.mcworld)** | **[ワールド版・軽い版（.mcworld・約35MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.217_light.mcworld)** |
-| **今のワールドを続ける** | **[アドオン版（.mcaddon・約52MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.217.mcaddon)** | **[アドオン版・軽い版（.mcaddon・約35MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.217_light.mcaddon)** |
+| **これから始める** | **[ワールド版（.mcworld・約52MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.218.mcworld)** | **[ワールド版・軽い版（.mcworld・約35MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.218_light.mcworld)** |
+| **今のワールドを続ける** | **[アドオン版（.mcaddon・約52MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.218.mcaddon)** | **[アドオン版・軽い版（.mcaddon・約35MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/professional/MineQuest_v1.3.218_light.mcaddon)** |
 
 必要なのは、4つのうち1つだけです。
 
