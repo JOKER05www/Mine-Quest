@@ -1,6 +1,6 @@
 # Mine Quest 【大型ストーリー体験版】
 
-![Mine Quest 大型ストーリー体験版](files/story/cover.jpg)
+![Mine Quest 大型ストーリー体験版](files/story/cover_v2.jpg)
 
 モンスターを仲間にして戦う、マインクラフト統合版のストーリーRPGです。舞台は廃都ヨスガ。第1章「ほどけないちょうちょ結び」を、最後まで無料で遊べます。
 
