@@ -6,6 +6,9 @@
 
 **[体験版をダウンロード（.mcworld・約22MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Story_Trial.mcworld)**
 
+<p align="center"><img src="files/story/visual.jpg" alt="Mine Quest 廃都ヨスガ 体験版"></p>
+<h2 align="center">魔獣を手なづけ、君だけの最強のパーティを築き上げろ！</h2>
+
 ### あらすじ
 街の水路が流れ着く、川べり。目を覚ましたあなたは、自分の名前も、住んでいた場所も思い出せません。右足には、誰かが巻いた包帯と、大きなちょうちょ結び。
 
