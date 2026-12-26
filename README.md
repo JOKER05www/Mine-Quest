@@ -27,7 +27,6 @@
 3. ワールドの一覧に「Mine Quest 第一章」が増えるので、開けば始まります。
 
 - マインクラフト統合版の**1.21.120以降**が必要です。Java版では遊べません。
-- 前の版のワールドを続けて遊ぶ時は、先にワールドをコピーしてから、[更新用のファイル（.mcaddon・約19MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Story_Update.mcaddon)を取り込み、ワールドの設定でパックを新しい版（26.360.950）にします。
 - 必要なパックは全部ワールドに入っています。実験的機能の設定もいりません。
 - 下のMine Quest Professionalとは別の作品です。パックを混ぜずに、このワールドだけで遊んでください。
 
