@@ -22,7 +22,7 @@ input{position:absolute;opacity:0;width:1px;height:1px}
 <h1>ワールドを新しくする</h1>
 <p class="sub">仲間・お金・地図は変えません。元のワールドも残ります。</p>
 <ol>
-<li><b>1　自分のワールドを選ぶ</b><p class="sub">マイクラのワールド編集から「ワールドのエクスポート」で保存した .mcworld</p>
+<li><b>1　自分のワールドを選ぶ</b><p class="sub" id="wh">マイクラのワールド編集から「ワールドのエクスポート」で保存した .mcworld</p>
 <label class="f">ワールドを選ぶ<input type="file" id="w"></label><p class="st" id="ws" role="status"></p></li>
 <li id="n0"><b>2　新しい版を選ぶ</b><p class="sub">配布している最新の Mine Quest（.mcworld か .mcaddon）</p>
 <label class="f">新しい版を選ぶ<input type="file" id="n"></label><p class="st" id="ns" role="status"></p></li>
@@ -39,7 +39,7 @@ class Err extends Error{}
 async function yomu(f){
   const tl=Math.min(f.size,65557),t=new DataView(await f.slice(f.size-tl).arrayBuffer());let p=tl-22;
   while(p>=0&&t.getUint32(p,true)!==0x06054b50)p--;
-  if(p<0)throw new Err('このファイルは読めません。.mcworld を選んでください。');
+  if(p<0)throw new Err('このファイルは読めません。ワールドの .mcworld か .zip を選んでください。');
   const n=t.getUint16(p+10,true),sz=t.getUint32(p+12,true),of=t.getUint32(p+16,true);
   if(n===65535||of===0xffffffff)throw new Err('大きすぎて、このページでは扱えません。');
   const b=await f.slice(of,of+sz).arrayBuffer(),d=new DataView(b),L=[];let q=0;
@@ -94,6 +94,8 @@ async function hozon(b,n){
   const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);
 }
 const ng=(el,e)=>{el.className='st bad';el.textContent=e instanceof Err?e.message:'読めませんでした。別のブラウザ（Safari・Chrome の新しい版）で試してください。';console.error(e)};
+// スマホの マイクラには エクスポートの ボタンが 無い → フォルダを 圧縮した .zip を そのまま 選べる
+{const u=navigator.userAgent,i=/iPhone|iPad/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1);if(i||/Android/.test(u)){$('wh').style.whiteSpace='pre-line';$('wh').textContent=i?'マイクラを閉じて「ファイル」アプリを開き、\nこのiPhone内（iPad内）→ Minecraft → games → com.mojang → minecraftWorlds の順に進みます。\n遊んでいるワールドのフォルダ（変更日がいちばん新しい物）を長押し →「圧縮」。\nできた .zip をここで選びます。名前は変えなくて大丈夫です。':'ファイル管理アプリで games → com.mojang → minecraftWorlds を開きます。\n遊んでいるワールドのフォルダを圧縮し、できた .zip をここで選びます。名前は変えなくて大丈夫です。'}}
 $('w').onchange=async e=>{const f=e.target.files[0];if(!f)return;W=null;const s=$('ws');s.className='st';s.textContent='調べています…';try{W=await world(f);s.textContent=W.v?`今の版 ${ver(W.v)}`:W.tam?'「お試し」のパックが入ったワールドです。本編のパックに戻します。':'パックが外れています。新しいパックを入れ直します。'}catch(x){ng(s,x)}hyouji()};
 const shin=async f=>{N=null;const s=$('ns');s.className='st';s.textContent='調べています…';try{N=await atarashii(f);s.textContent=`新しい版 ${ver(N.v)}`}catch(x){ng(s,x)}hyouji()};
 // 置いた 場所に 新しい版が あれば 自動で 使う（選ぶのは 自分の ワールドだけ）。無ければ 手で 選ぶ
