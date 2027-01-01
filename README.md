@@ -10,9 +10,9 @@
 
 | 版 | 向いている機種 | はじめて遊ぶ（ワールド） | 続きから遊ぶ（アドオン） |
 |---|---|---|---|
-| **通常版**（26.363.1347） | PC・新しいスマホ | **[ワールド（約38MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_World.mcworld)** | **[アドオン（約35MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Addon.mcaddon)** |
-| **軽量版**（26.363.1348） | ふつうのスマホ・タブレット | **[ワールド（約29MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Karui_World.mcworld)** | **[アドオン（約25MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Karui_Addon.mcaddon)** |
-| **最軽量版**（26.363.1349） | 途中で落ちる・重い機種 | **[ワールド（約24MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Saikeiryou_World.mcworld)** | **[アドオン（約20MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Saikeiryou_Addon.mcaddon)** |
+| **通常版**（26.363.1356） | PC・新しいスマホ | **[ワールド（約41MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_World.mcworld)** | **[アドオン（約38MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Addon.mcaddon)** |
+| **軽量版**（26.363.1357） | ふつうのスマホ・タブレット | **[ワールド（約30MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Karui_World.mcworld)** | **[アドオン（約27MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Karui_Addon.mcaddon)** |
+| **最軽量版**（26.363.1358） | 途中で落ちる・重い機種 | **[ワールド（約26MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Saikeiryou_World.mcworld)** | **[アドオン（約22MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Saikeiryou_Addon.mcaddon)** |
 
 必要なのは、6つのうち1つだけです。迷ったら軽量版を選んでください。
 
@@ -28,7 +28,7 @@
 ### 続きから遊ぶ人（アドオン）
 1. 念のため、いまのワールドをコピーしておきます。
 2. ダウンロードしたファイルを開きます。マイクラが起動して、アドオンが入ります。
-3. 第二章の版で遊んでいた人は、ワールドの設定の「ビヘイビアーパック」と「リソースパック」で、「第二章」のパックをいちど無効にして、説明に新しい版の番号（26.363.1347〜1349）が出ている方を有効にします。第一章の版で遊んでいた人は、「ビヘイビアーパック」を開きます。名前に「第1章」と付いた2つを無効にして、「第二章」と付いた2つを有効にします。
+3. 第二章の版で遊んでいた人は、ワールドの設定の「ビヘイビアーパック」と「リソースパック」で、「第二章」のパックをいちど無効にして、説明に新しい版の番号（26.363.1356〜1358）が出ている方を有効にします。第一章の版で遊んでいた人は、「ビヘイビアーパック」を開きます。名前に「第1章」と付いた2つを無効にして、「第二章」と付いた2つを有効にします。
 4. 「リソースパック」も同じように、「第1章」の2つから「第二章」の2つに入れかえます。
 5. ワールドを開きます。「新しい版になりました」と出れば成功です。仲間もお金も、進んだ所も、そのまま残ります。
 
@@ -44,7 +44,7 @@
 
 - マインクラフト統合版の**1.21.120以降**が必要です。Java版では遊べません。実験的機能の設定はいりません。
 - スイッチ・PlayStation・Xboxでは、ファイルを開けません。スマホかPCの人のワールドに参加すると、いっしょに遊べます。
-- カメラが固まった時や、動けない時は、持ち物の「バグを直す道具」（スパナの絵）を使ってください。
+- カメラが固まった時や、動けない時は、持ち物の「便利スパナ」を使ってください。
 - 下のMine Quest Professionalとは別の作品です。パックを混ぜないでください。
 
 <h2 align="center">魔獣を手なづけ、君だけの最強のパーティを築き上げろ！</h2>
@@ -65,6 +65,28 @@
 
 <details>
 <summary><b>アップデート情報</b></summary>
+
+**版 26.363.1356（通常版）・1357（軽量版）・1358（最軽量版）**
+
+直した所
+
+- 仲間の入れ替えの画面で、枠と魔獣の絵が消えるという報告を受けて、画面の開き方を変えました。画面も軽くしました。
+- 「便利スパナ」（前の「バグを直す道具」）から何かを選ぶと、画面が消えて動けなくなる所を直しました。
+- 同じ人が2人に増える所を直しました。
+- 人に話しかけると、別の場所へ飛んで、関係のない話が始まる所を直しました。
+
+新しくした所
+
+- 人と話す操作を、長押し（PCは右クリック）にしました。軽くさわる（PCは左クリック）と、たたきます。
+- 街の人たちが、話す時や仕事の時に、体を動かすようになりました。火・TNT・爆発・床の穴など、115種類の行動に反応します。
+- お金で街を立て直せるようになりました。商店街、畑、釣り場、自分の家、湯屋、花火の祭りの6つです。
+- ペットをなでる、だく、ボールで遊ぶことができます。道具屋に「魔獣の品」が並びます。
+- 月と給料日ができました。「みんなの暮らし」をオンにすると、風邪や、けんかと仲直りなどの出来事も起きます。
+- 第二章の自由時間に、街の近くへ暴走した魔獣が出ることがあります。
+- 掲示板の討伐の報酬を、豪華にしました。
+- 「便利スパナ」で、章と場面を前や後ろへ動かせるようになりました。
+- 戦いとスカウトの効果音を増やしました。
+- 最軽量版を、もっと軽くしました。
 
 **版 26.363.1347（通常版）・1348（軽量版）・1349（最軽量版）**
 
