@@ -10,9 +10,9 @@
 
 | 版 | 向いている機種 | はじめて遊ぶ（ワールド） | 続きから遊ぶ（アドオン） |
 |---|---|---|---|
-| **通常版**（26.363.1377） | PC・新しいスマホ | **[ワールド（約42MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_World.mcworld)** | **[アドオン（約39MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Addon.mcaddon)** |
-| **軽量版**（26.363.1378） | ふつうのスマホ・タブレット | **[ワールド（約32MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Karui_World.mcworld)** | **[アドオン（約28MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Karui_Addon.mcaddon)** |
-| **最軽量版**（26.363.1379） | 途中で落ちる・重い機種 | **[ワールド（約27MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Saikeiryou_World.mcworld)** | **[アドオン（約23MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Saikeiryou_Addon.mcaddon)** |
+| **通常版**（26.363.1380） | PC・新しいスマホ | **[ワールド（約42MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_World.mcworld)** | **[アドオン（約39MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Addon.mcaddon)** |
+| **軽量版**（26.363.1381） | ふつうのスマホ・タブレット | **[ワールド（約32MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Karui_World.mcworld)** | **[アドオン（約28MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Karui_Addon.mcaddon)** |
+| **最軽量版**（26.363.1382） | 途中で落ちる・重い機種 | **[ワールド（約27MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Saikeiryou_World.mcworld)** | **[アドオン（約23MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Saikeiryou_Addon.mcaddon)** |
 
 必要なのは、6つのうち1つだけです。迷ったら軽量版を選んでください。
 
@@ -28,7 +28,7 @@
 ### 続きから遊ぶ人（アドオン）
 1. 念のため、いまのワールドをコピーしておきます。
 2. ダウンロードしたファイルを開きます。マイクラが起動して、アドオンが入ります。
-3. 第二章の版で遊んでいた人は、ワールドの設定の「ビヘイビアーパック」と「リソースパック」で、「第二章」のパックをいちど無効にして、説明に新しい版の番号（26.363.1377〜1379）が出ている方を有効にします。第一章の版で遊んでいた人は、「ビヘイビアーパック」を開きます。名前に「第1章」と付いた2つを無効にして、「第二章」と付いた2つを有効にします。
+3. 第二章の版で遊んでいた人は、ワールドの設定の「ビヘイビアーパック」と「リソースパック」で、「第二章」のパックをいちど無効にして、説明に新しい版の番号（26.363.1380〜1382）が出ている方を有効にします。第一章の版で遊んでいた人は、「ビヘイビアーパック」を開きます。名前に「第1章」と付いた2つを無効にして、「第二章」と付いた2つを有効にします。
 4. 「リソースパック」も同じように、「第1章」の2つから「第二章」の2つに入れかえます。
 5. ワールドを開きます。「新しい版になりました」と出れば成功です。仲間もお金も、進んだ所も、そのまま残ります。
 
@@ -65,6 +65,10 @@
 
 <details>
 <summary><b>アップデート情報</b></summary>
+
+**版 26.363.1380（通常版）・1381（軽量版）・1382（最軽量版）**
+
+- 文字の大きさを「大きめ」にした小さい画面で、セリフの最後の行が切れる所と、戦いの大きい文字が左の記録に触れる所を直しました。
 
 **版 26.363.1377（通常版）・1378（軽量版）・1379（最軽量版）**
 
