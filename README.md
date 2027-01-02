@@ -10,9 +10,9 @@
 
 | 版 | 向いている機種 | はじめて遊ぶ（ワールド） | 続きから遊ぶ（アドオン） |
 |---|---|---|---|
-| **通常版**（26.363.1380） | PC・新しいスマホ | **[ワールド（約42MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_World.mcworld)** | **[アドオン（約39MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Addon.mcaddon)** |
-| **軽量版**（26.363.1381） | ふつうのスマホ・タブレット | **[ワールド（約32MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Karui_World.mcworld)** | **[アドオン（約28MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Karui_Addon.mcaddon)** |
-| **最軽量版**（26.363.1382） | 途中で落ちる・重い機種 | **[ワールド（約27MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Saikeiryou_World.mcworld)** | **[アドオン（約23MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Saikeiryou_Addon.mcaddon)** |
+| **通常版**（26.363.1383） | PC・新しいスマホ | **[ワールド（約42MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_World.mcworld)** | **[アドオン（約39MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Addon.mcaddon)** |
+| **軽量版**（26.363.1384） | ふつうのスマホ・タブレット | **[ワールド（約32MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Karui_World.mcworld)** | **[アドオン（約28MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Karui_Addon.mcaddon)** |
+| **最軽量版**（26.363.1385） | 途中で落ちる・重い機種 | **[ワールド（約27MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Saikeiryou_World.mcworld)** | **[アドオン（約23MB）](https://github.com/JOKER05www/Mine-Quest/raw/main/files/story/MineQuest_Yosuga_Saikeiryou_Addon.mcaddon)** |
 
 必要なのは、6つのうち1つだけです。迷ったら軽量版を選んでください。
 
@@ -28,7 +28,7 @@
 ### 続きから遊ぶ人（アドオン）
 1. 念のため、いまのワールドをコピーしておきます。
 2. ダウンロードしたファイルを開きます。マイクラが起動して、アドオンが入ります。
-3. 第二章の版で遊んでいた人は、ワールドの設定の「ビヘイビアーパック」と「リソースパック」で、「第二章」のパックをいちど無効にして、説明に新しい版の番号（26.363.1380〜1382）が出ている方を有効にします。第一章の版で遊んでいた人は、「ビヘイビアーパック」を開きます。名前に「第1章」と付いた2つを無効にして、「第二章」と付いた2つを有効にします。
+3. 第二章の版で遊んでいた人は、ワールドの設定の「ビヘイビアーパック」と「リソースパック」で、「第二章」のパックをいちど無効にして、説明に新しい版の番号（26.363.1383〜1385）が出ている方を有効にします。第一章の版で遊んでいた人は、「ビヘイビアーパック」を開きます。名前に「第1章」と付いた2つを無効にして、「第二章」と付いた2つを有効にします。
 4. 「リソースパック」も同じように、「第1章」の2つから「第二章」の2つに入れかえます。
 5. ワールドを開きます。「新しい版になりました」と出れば成功です。仲間もお金も、進んだ所も、そのまま残ります。
 
@@ -65,6 +65,19 @@
 
 <details>
 <summary><b>アップデート情報</b></summary>
+
+**版 26.363.1383（通常版）・1384（軽量版）・1385（最軽量版）**
+
+- 物語・掲示板・事件簿の、名前つきの相手との戦いで、仲間の魔獣が1ターンに1回しか動けず、特性も効いていなかった所を直しました。体格や特性に書いてある回数だけ動きます。
+- 1ターンに2回以上動く魔獣の技を選ぶ時、先に選んだ技のMPを引いて見せるようにしました。2回目・3回目の行動が、MP不足でむだになる所を直すためです。「前と同じ」も同じように直しました。
+- 名前つきの相手との戦いで、4匹目の仲間が出てこない所を直しました。
+- 使いおわった絶技のボタンに、「使用ずみ」と出るようにしました。
+- 真夜中や屋根の下の戦いが、暗くて見えにくかった所を直しました。戦いの間は、どこでも昼と同じ明るさで見えます。場所・敵の強さ・技は変わりません。
+- 店の人に話しかけると、会話を挟まずに、すぐ買い物の画面が出るようにしました（道具屋・宿屋・八百屋・飴屋・大工・西の通りの店・湯屋・畑・釣り場）。会話の場面になるのは主な人だけで、街の人は短い一言を返します。
+- 道具屋と宿屋は、夜と休みの日も使えるようにしました。店の前の呼び鈴を鳴らすと、店の人が出てきます。
+- 街の人の居場所を見直しました。食べる・座る・書く・洗う・そうじをする所を、食堂・台所・椅子・机・水場に合わせています。椅子から少し浮いて座っていた所と、目を開けたまま眠っていた所も直しました。
+- メニューが消えて動けなくなることがあったので、メニューを開く・閉じる時の、うすくなる動きをなくしました。
+- 動けない・画面に残った字・カメラ・かくつき・音・二人になった人・欠けた床などを、ワールドが自分で見つけて直すようにしました。直した時のお知らせは出ません。
 
 **版 26.363.1380（通常版）・1381（軽量版）・1382（最軽量版）**
 
